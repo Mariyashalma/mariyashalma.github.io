@@ -387,6 +387,10 @@ section{padding-block:clamp(72px,10vw,128px)}
 .card h3{font-size:1.15rem; letter-spacing:-.015em}
 .card p{font-size:.92rem}
 .card .chips{margin-top:auto; padding-top:8px}
+#projects .card .k{font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+#projects .card .top .k:first-child{color:var(--acc-ink)}
+#projects .card h3{font-size:1.3rem}
+#projects .card p{font-size:.95rem; color:var(--ink-2)}
 
 .band{background:color-mix(in srgb, var(--panel) 84%, transparent); border-block:1px solid var(--line)}
 .feature{display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr); gap:0; margin-bottom:16px; border:1px solid var(--line); border-radius:24px; background:var(--panel); overflow:hidden; box-shadow:var(--shadow)}
@@ -604,9 +608,8 @@ footer{padding-block:32px 48px; font-size:.86rem; color:var(--faint)}
     </a>
     <nav aria-label="Sections"><ul class="links" id="links">
       <li><a href="#services">Services</a></li>
-      <li><a href="#work">Selected work</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#lab">Demos</a></li>
-      <li><a href="#process">Process</a></li>
       <li><a href="#about">About</a></li>
       <li class="only-menu"><a href="#contact">Discuss an automation project</a></li>
     </ul></nav>
@@ -628,7 +631,7 @@ footer{padding-block:32px 48px; font-size:.86rem; color:var(--faint)}
       <p class="lede">I design and build AI-powered tools for finance, insurance and compliance teams, from document processing and information retrieval to reporting workflows and decision support.</p>
       <div class="cta">
         <a class="btn btn-acc mag" href="#contact">Discuss an automation project <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-line mag" href="#work">Explore selected work</a>
+        <a class="btn btn-line mag" href="#projects">Explore projects</a>
       </div>
       <p class="trust-note">Practical demos use synthetic sample data. Client details are kept confidential.</p>
       <span class="live"><i></i>Available for freelance projects · remote, overlaps EU mornings</span>
@@ -704,21 +707,24 @@ footer{padding-block:32px 48px; font-size:.86rem; color:var(--faint)}
   </div>
 </section>
 
-<!-- ================= SELECTED WORK ================= -->
-<section id="work" class="band">
+<!-- ================= FREELANCE PROJECTS ================= -->
+<section id="projects" class="band">
   <div class="wrap">
     <div class="head rv">
-      <span class="kicker">Selected work</span>
-      <h2>Three projects, described <em class="s">plainly</em></h2>
-      <p>Client names, data and code are not shown. Each project has a demo you can try below.</p>
+      <span class="kicker">Freelance projects</span>
+      <h2>Software and AI built for <em class="s">clients</em></h2>
+      <p>Freelance work since 2025. Client names are not shown; each project is described by industry.</p>
     </div>
-    <div class="cases">
-      <article class="case rv"><div class="case-head"><span class="k">Finance</span><h3>Supplier invoice workflow</h3><a class="case-demo" href="#lab" data-demo="0">See the demo <span aria-hidden="true">→</span></a></div><dl><div><dt>Challenge</dt><dd>Supplier invoices arrived by email and were read, checked and approved by hand before payment.</dd></div><div><dt>My contribution</dt><dd>Design and build of the intake, the extraction step, the review screens and the data model.</dd></div><div><dt>Approach</dt><dd>Invoices are collected from a mailbox and read with document OCR and a language model that must return a fixed structure. They are then checked for duplicates and matched to a supplier before a person approves them.</dd></div><div><dt>Validation</dt><dd>Each extracted field carries a confidence value, duplicates are caught by rule, and a person reviews every invoice before any payment step.</dd></div><div><dt>Outcome</dt><dd>A working review-and-approve workflow in place of manual keying.</dd></div><div><dt>Disclosure</dt><dd>Client work, described in general terms. The demo uses synthetic data.</dd></div></dl></article>
-      <article class="case rv"><div class="case-head"><span class="k">Insurance</span><h3>Accident-claim analysis</h3><a class="case-demo" href="#lab" data-demo="1">See the demo <span aria-hidden="true">→</span></a></div><dl><div><dt>Challenge</dt><dd>Accident declaration forms arrived as PDFs and were typed in by hand before a claim could be assessed.</dd></div><div><dt>My contribution</dt><dd>Design and build of the document pipeline, the rules service and the review app for staff.</dd></div><div><dt>Approach</dt><dd>Forms are split into sections and read with custom OCR models and a language model. A separate rules service, written as ordinary code, works out how responsibility is shared between the parties.</dd></div><div><dt>Validation</dt><dd>Fields the system is unsure about go to a person, and the rules service has an automated test suite. It supports the form templates it was built for.</dd></div><div><dt>Outcome</dt><dd>A pipeline from incoming form to a reviewed claim record with a suggested split of responsibility.</dd></div><div><dt>Disclosure</dt><dd>Client work, described in general terms. The demo uses synthetic data.</dd></div></dl></article>
-      <article class="case rv"><div class="case-head"><span class="k">Compliance</span><h3>Regulation search assistant</h3><a class="case-demo" href="#lab" data-demo="2">See the demo <span aria-hidden="true">→</span></a></div><dl><div><dt>Challenge</dt><dd>Compliance staff need exact answers from long regulations, together with the source article.</dd></div><div><dt>My contribution</dt><dd>Design and build of the collection, indexing and search pipeline.</dd></div><div><dt>Approach</dt><dd>Public EU regulations are split by article, indexed for both meaning-based and keyword search, and tagged by who each article applies to. Answers cite the article they come from.</dd></div><div><dt>Validation</dt><dd>Articles are split and labelled so that every answer can be traced back to the exact article it came from.</dd></div><div><dt>Outcome</dt><dd>A searchable collection of public regulations that returns answers with their source.</dd></div><div><dt>Disclosure</dt><dd>Client work built on public legal texts. The demo uses the public text of GDPR.</dd></div></dl></article>
+    <div class="builds">
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Fire safety</span><span class="k">2025–26</span></div><h3>AMC inspection portal</h3><p>Web and Android portal for fire-safety maintenance contracts: assets with QR labels, on-site checklist inspections with photos, signatures and GPS checks, review and approval, PDF reports and email escalations. Migrated from a prototype to a REST API on Azure SQL; runs on Azure Container Apps.</p><ul class="chips"><li>React</li><li>Node.js</li><li>Azure SQL</li><li>Capacitor</li><li>Playwright</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Education</span><span class="k">2026</span></div><h3>Consultancy CRM with WhatsApp</h3><p>Internal CRM and back office for a study-abroad consultancy: leads, campaigns, staff, assets, attendance and helpdesk. WhatsApp Business messaging with templates, bulk broadcasts and opt-out handling. Role-based access; migrated from SQLite to Azure SQL.</p><ul class="chips"><li>Next.js</li><li>Prisma</li><li>Azure SQL</li><li>WhatsApp API</li><li>App Service</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Events</span><span class="k">Jan 2026</span></div><h3>QR registration and gift distribution</h3><p>Built for a two-day education fair: students register with phone OTP and receive a QR code; staff scan it at the event to hand out gifts and block duplicate claims. Admin dashboard with export.</p><ul class="chips"><li>React</li><li>Express</li><li>Firebase Auth</li><li>Docker</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Education finance</span><span class="k">2026</span></div><h3>Grant and loan management CRM</h3><p>Back office for education-loan applications from lead to disbursement: loans, forex deals, fees, partner commissions, revenue and SLA dashboards, audit log and generated invoice PDFs.</p><ul class="chips"><li>Next.js</li><li>NextAuth</li><li>Prisma</li><li>pdf-lib</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Language technology</span><span class="k">2026</span></div><h3>Tamil-language AI platform</h3><p>Translation, speech and text tools for Tamil on Azure OpenAI and Azure Speech, packaged as a website and Android apps (the tutor is demo 05 below). Includes a Tamil LLM pipeline: corpus cleaning with MinHash deduplication, a SentencePiece tokenizer and a pilot pretraining run on 67,587 Wikipedia documents.</p><ul class="chips"><li>PyTorch</li><li>SentencePiece</li><li>Azure OpenAI</li><li>Next.js</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Media production</span><span class="k">Aug 2026</span></div><h3>Film-series database and AI pipeline</h3><p>Database of 1,330 Thirukkural couplets, 133 chapters and 3,990 commentaries with Tamil and English search, feeding a prompt library for AI video generation and Tamil text-to-speech, with QC and assembly scripts.</p><ul class="chips"><li>Node.js</li><li>SQLite</li><li>Google GenAI</li><li>TTS</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Websites</span><span class="k">2026</span></div><h3>Client websites</h3><p>A study-abroad consultancy's website with student registration and Azure Functions for social feeds and emails, plus sites for an education-loan lender comparison with an EMI calculator, two Belgian and two Indian IT-services companies, and a government Tamil e-library with an in-page book reader. Contact forms on serverless endpoints with validation and rate limiting.</p><ul class="chips"><li>React</li><li>Next.js</li><li>Azure Functions</li><li>SEO</li></ul></article>
+      <article class="card rv"><span class="glare" aria-hidden="true"></span><div class="top"><span class="k">Product prototype</span><span class="k">Aug 2026</span></div><h3>Celebration page builder</h3><p>Block-based builder for birthday, wedding and invitation pages, shared by link or QR code, with magic-link sign-in, photo uploads, moderated wishes and RSVPs.</p><ul class="chips"><li>Next.js</li><li>PostgreSQL</li><li>Prisma</li><li>NextAuth</li></ul></article>
     </div>
-    <h3 class="also-h rv">Other delivered work</h3>
-    <p class="aside rv" style="margin-top:8px">Regulatory reporting, a risk and controls application, an approval workflow for AI tools, a software cost register, task and timesheet tools, a report summariser, an e-learning course and a wealth-management application. Details are available on request, within confidentiality limits.</p>
   </div>
 </section>
 
@@ -774,35 +780,6 @@ footer{padding-block:32px 48px; font-size:.86rem; color:var(--faint)}
   </div>
 </section>
 
-<!-- ================= PROCESS ================= -->
-<section id="process" class="band">
-  <div class="wrap">
-    <div class="head-split">
-      <div class="head rv">
-        <span class="kicker">Process</span>
-        <h2>From first conversation to <em class="s">handover</em></h2>
-        <p>Five steps, starting with the smallest useful deliverable.</p>
-      </div>
-      <figure class="pic rv"><img src="assets/code.jpg" alt="Code on a laptop screen" loading="lazy"></figure>
-    </div>
-    <div class="flow five rv">
-      <div class="flow-line" aria-hidden="true"><i></i></div>
-      <div class="fs"><span class="dot">01</span><h3>Discovery</h3><p>Understand the workflow, users, risks, data constraints and current pain.</p></div>
-      <div class="fs"><span class="dot">02</span><h3>Scope</h3><p>Agree the smallest useful deliverable, acceptance criteria and what is out of scope.</p></div>
-      <div class="fs"><span class="dot">03</span><h3>Prototype</h3><p>Build against approved sample or synthetic data first.</p></div>
-      <div class="fs"><span class="dot">04</span><h3>Evaluate</h3><p>Test quality, failure cases, privacy and human review.</p></div>
-      <div class="fs"><span class="dot">05</span><h3>Handover</h3><p>Documentation, known limitations and a recommended next step.</p></div>
-    </div>
-    <p class="aside rv">Production deployment is discussed once access, security, data governance and integration requirements are understood.</p>
-    <h3 class="also-h rv">Common questions</h3>
-    <div class="faq">
-      <details><summary>Do you work with clients in Europe?<i></i></summary><p>Yes, most current work is for European clients. India is 3½ to 4½ hours ahead of central Europe, so European mornings overlap with Indian afternoons.</p></details>
-      <details><summary>What happens to our data?<i></i></summary><p>Prototypes start on approved sample or synthetic data. No passwords or keys are stored in code, an NDA is fine, and client documents never appear in public demos.</p></details>
-      <details><summary>Is a small project fine?<i></i></summary><p>Yes. One document type, one report or one workflow is a normal place to start.</p></details>
-    </div>
-  </div>
-</section>
-
 <!-- ================= ABOUT ================= -->
 <section id="about">
   <div class="wrap">
@@ -815,11 +792,12 @@ footer{padding-block:32px 48px; font-size:.86rem; color:var(--faint)}
       <div>
         <p class="bio rv">I'm a data scientist and AI engineer based in Chennai and Paris. I started as a Java developer on insurance and airline systems, then worked in a bank's operations team. I completed a Master's in Data Management and Artificial Intelligence at ECE Paris in 2025, and today I build data and AI software for European clients.</p>
         <div class="job rv"><span class="when">2025 — now</span><div><h3>Data Scientist <span>· Consulting firm, Europe</span></h3><p>Data and AI software for European clients: document reading, compliance tools, bank connections, automation and dashboards.</p></div></div>
+        <div class="job rv"><span class="when">2025 — now</span><div><h3>Freelance Developer <span>· Independent</span></h3><p>Web, mobile and AI applications on Azure, listed under Projects.</p></div></div>
         <div class="job rv"><span class="when">2024 — 2025</span><div><h3>Assistant Manager <span>· Axis Bank</span></h3><p>Automated daily management reports and dashboards, checked transactions, and prepared escalation reports on disputed cases.</p></div></div>
         <div class="job rv"><span class="when">2019 — 2023</span><div><h3>Java Developer <span>· Advisewise Solutions</span></h3><p>Built and maintained back-end systems for insurance, airline and retail clients.</p></div></div>
         <div class="facts rv">
           <div><h4>Education</h4><p><b>Master, Data Management &amp; Artificial Intelligence</b><br>ECE Paris, 2024 to 2025</p><p><b>MBA, Finance</b><br>Tamilnadu Open University, 2020 to 2022</p><p><b>B.E. Computer Science</b><br>Anna University, 2015 to 2019</p></div>
-          <div><h4>Tools</h4><p><b>Data science</b><br>Python, SQL, scikit-learn, TensorFlow, PySpark, Power BI</p><p><b>AI and cloud</b><br>Azure OpenAI, Document Intelligence, AI Search, Azure Speech</p><p><b>Software</b><br>FastAPI, Node.js, React, TypeScript, PostgreSQL, Java</p></div>
+          <div><h4>Tools</h4><p><b>Data science</b><br>Python, SQL, scikit-learn, TensorFlow, PySpark, Power BI</p><p><b>AI and cloud</b><br>Azure OpenAI, Document Intelligence, AI Search, Azure Speech</p><p><b>Software</b><br>FastAPI, Node.js, React, Next.js, TypeScript, Prisma, PostgreSQL, Azure SQL, Java</p></div>
           <div><h4>Languages</h4><p>English (fluent)<br><span lang="ta">தமிழ்</span> Tamil (native)<br>French (basic)</p></div>
         </div>
       </div>
@@ -971,7 +949,7 @@ const LIVE_TUTOR_URL = "";
   const links = $$("#links a");
   if ("IntersectionObserver" in window){
     const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin:"-40% 0px -55% 0px"});
-    ["services","work","lab","process","about"].forEach(id => so.observe(document.getElementById(id)));
+    ["services","projects","lab","about"].forEach(id => so.observe(document.getElementById(id)));
   }
 
   /* ---------- headline: words rise in ---------- */
@@ -1147,10 +1125,10 @@ const LIVE_TUTOR_URL = "";
       {t:"Player model", k:"Data science", i:"chart", demo:3},
       {t:"Tamil tutor", k:"Language", i:"chat", demo:4},
       {t:"Kids' language tutor", k:"Language", i:"chat", demo:5},
-      {t:"Wealth app", k:"Client work", i:"home", href:"#work"},
+      {t:"Inspection portal", k:"Fire safety", i:"shield", href:"#projects"},
       {t:"Churn prediction", k:"Data science", i:"chart", href:"#ds"},
-      {t:"Regulator reports", k:"Compliance", i:"doc", href:"#work"},
-      {t:"Risk and controls app", k:"Compliance", i:"shield", href:"#work"}
+      {t:"Consultancy CRM", k:"Education", i:"home", href:"#projects"},
+      {t:"Tamil AI platform", k:"Language", i:"chat", href:"#projects"}
     ];
     const slots = () => stage.clientWidth < 430
       ? [{x:29,y:34,r:-4},{x:71,y:18,r:4}]
